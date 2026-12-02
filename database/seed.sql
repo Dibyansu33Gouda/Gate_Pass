@@ -48,7 +48,7 @@ INSERT INTO users (user_id, username, password_hash, role, staff_id, resident_id
 (5, 'resident_aarav','$argon2id$v=19$m=65536,t=3,p=4$DOgM6evOgHXQ048TfiDhJw$ucSndqIQBZplN/3CXACxyEIeATstafE400NJp0byPqU',  'resident', NULL, 1),
 (6, 'resident_priya','$argon2id$v=19$m=65536,t=3,p=4$KMzrs3nerp9U/jI69YqIDA$6BFPWyNuBhIgkdsq7u+hCPieK5J1+pUTy5OJnT0rndw',  'resident', NULL, 2);
 
-`-- 5. Visitors (12 visitors with unique phone numbers)
+-- 5. Visitors (12 visitors with unique phone numbers)
 INSERT INTO visitors (visitor_id, visitor_name, phone, is_active) VALUES
 (1,  'Kavita Nair',      '9611004401', TRUE),
 (2,  'Gaurav Mehta',     '9611004402', TRUE),
